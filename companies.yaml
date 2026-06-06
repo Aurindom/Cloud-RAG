@@ -1,0 +1,16 @@
+companies:
+  MSFT:
+    name: Microsoft
+    cik: "0000789019"
+    fiscal_year_end_month: 6
+    query_aliases: [microsoft, msft]
+  AMZN:
+    name: Amazon
+    cik: "0001018724"
+    fiscal_year_end_month: 12
+    query_aliases: [amazon, amzn, aws]
+  GOOGL:
+    name: Alphabet (Google)
+    cik: "0001652044"
+    fiscal_year_end_month: 12
+    query_aliases: [alphabet, google, googl]

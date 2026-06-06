@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Data and indices (large binary files and generated artifacts)
+data/filings/
+data/faiss.index
+data/chunks.jsonl
+data/*.pkl
+data/*.txt
+# eval_results.json and xbrl_facts.parquet are committed (required deliverables)
+
+# Test cache
+.pytest_cache/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Internal planning and debug docs — not part of submission
+AUDIT_RECOMMENDATIONS.md
+GLOSSARY.md
+PROJECT_PLAN.md
+Future Prospects and Trade-offs.md
+Fixes.md

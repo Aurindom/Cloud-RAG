@@ -1,0 +1,74 @@
+models:
+  haiku: claude-haiku-4-5-20251001
+  sonnet: claude-sonnet-4-6
+
+retrieval:
+  chunk_size: 512
+  chunk_overlap: 64
+  top_k: 8
+  rerank_alpha: 0.3
+
+analysis:
+  material_delta_threshold: 0.10
+
+xbrl_concepts:
+  - Revenues
+  - RevenueFromContractWithCustomerExcludingAssessedTax
+  - GrossProfit
+  - CostOfRevenue
+  - CostOfGoodsAndServicesSold
+  - OperatingIncomeLoss
+  - NetIncomeLoss
+  - LongTermDebt
+  - LongTermDebtNoncurrent
+  - StockholdersEquity
+  - StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+  - NetCashProvidedByUsedInOperatingActivities
+  - PaymentsToAcquirePropertyPlantAndEquipment
+  - PaymentsForCapitalExpenditures
+  - PaymentsToAcquireProductiveAssets
+
+xbrl_concept_aliases:
+  revenue:
+    - Revenues
+    - RevenueFromContractWithCustomerExcludingAssessedTax
+    - SalesRevenueNet
+  gross_profit:
+    - GrossProfit
+  cost_of_revenue:
+    - CostOfRevenue
+    - CostOfGoodsAndServicesSold
+  operating_income:
+    - OperatingIncomeLoss
+  net_income:
+    - NetIncomeLoss
+  long_term_debt:
+    - LongTermDebt
+    - LongTermDebtNoncurrent
+  stockholders_equity:
+    - StockholdersEquity
+    - StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+  operating_cash_flow:
+    - NetCashProvidedByUsedInOperatingActivities
+  capex:
+    - PaymentsToAcquirePropertyPlantAndEquipment
+    - PaymentsToAcquireProductiveAssets
+    - PaymentsForCapitalExpenditures
+    - CapitalExpendituresIncurringObligation
+
+metrics:
+  cagr_start_year: 2022
+  cagr_end_year: 2024
+
+narrative:
+  target_fiscal_years: [2022, 2023, 2024]
+  embedding_model: BAAI/bge-small-en-v1.5
+  chars_per_token: 4
+
+edgar:
+  base_url: https://data.sec.gov
+  submissions_url: https://data.sec.gov/submissions/CIK{cik}.json
+  company_facts_url: https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json
+  filing_archive_url: https://www.sec.gov/Archives/edgar/data/{cik}/{accession}/{document}
+  filing_index_url: https://www.sec.gov/cgi-bin/browse-edgar
+  rate_limit_delay: 0.5

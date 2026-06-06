@@ -1,0 +1,63 @@
+questions:
+  - id: "n1"
+    question: "Why did AWS operating income improve in 2024?"
+    expected_route: "hybrid"
+    ticker: "AMZN"
+    fiscal_year: 2024
+    should_abstain: false
+
+  - id: "n2"
+    question: "What risks did Microsoft highlight in its FY2024 annual report?"
+    expected_route: "narrative"
+    ticker: "MSFT"
+    fiscal_year: 2024
+    should_abstain: false
+
+  - id: "n3"
+    question: "How did Alphabet explain its operating margin expansion in 2024?"
+    expected_route: "hybrid"
+    ticker: "GOOGL"
+    fiscal_year: 2024
+    should_abstain: false
+
+  - id: "n4"
+    question: "What were Amazon's key investment priorities in 2023?"
+    expected_route: "narrative"
+    ticker: "AMZN"
+    fiscal_year: 2023
+    should_abstain: false
+
+  - id: "n5"
+    question: "How did Microsoft's cloud strategy drive both revenue growth and margin improvement in 2024?"
+    expected_route: "hybrid"
+    ticker: "MSFT"
+    fiscal_year: 2024
+    should_abstain: false
+
+  - id: "n6"
+    question: "What was the revenue on Mars in 2024?"
+    expected_route: "xbrl"
+    ticker: null
+    fiscal_year: 2024
+    should_abstain: true
+
+  - id: "c1"
+    question: "What is the difference between Microsoft's cloud strategy and Amazon's?"
+    expected_route: "comparison"
+    ticker: null
+    fiscal_year: null
+    should_abstain: false
+
+  - id: "c2"
+    question: "Compare the operating margin changes at Microsoft and Alphabet in 2024."
+    expected_route: "comparison"
+    ticker: null
+    fiscal_year: 2024
+    should_abstain: false
+
+  - id: "c3"
+    question: "How does Amazon's investment strategy differ from Alphabet's approach to AI?"
+    expected_route: "comparison"
+    ticker: null
+    fiscal_year: null
+    should_abstain: false
